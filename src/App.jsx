@@ -4,7 +4,7 @@ import Hero from "./components/Hero";
 import ServiceList from "./components/serviceList";
 import BookingForm from "./components/BookingForm";
 import BookingList from "./components/BookingList";
-import Footer from "./components/Footer";
+import Footer from "./components/footer";
 
 import services from "./data/services";
 
